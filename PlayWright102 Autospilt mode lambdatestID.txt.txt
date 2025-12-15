@@ -1,0 +1,16 @@
+Autosplit
+Following id's of testcases
+TestScenario1:
+simpleFormDemoTest
+Chrome-PDHDC-UABZ6-MISDP-04I68
+Edge-JGR39-9MTAO-UHNOP-VMDV6
+
+TestScenario2:
+sliderDemoTest
+Chrome-DGHV0-RPVAV-W4J8A-FEV6O
+Edge-OYLLV-XFRLQ-AHGAQ-AFUGU
+
+TestScenario3:
+FormFillingTest
+Chrome-NBHQZ-WLBEC-TG82P-IMRWI
+Edge-AGH9I-OBWNS-5OYPJ-KCUXE
